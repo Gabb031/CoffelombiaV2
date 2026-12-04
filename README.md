@@ -31,7 +31,7 @@ Proyecto web de especialidad dedicado al café colombiano, desarrollado completa
 * **HTML5** (Estructura semántica)
 * **CSS3** (Estilos personalizados y diseño adaptable)
 * **JavaScript (Vanilla ES6+)** (Manipulación del DOM, manejo de eventos y validación de estado)
-* **Vercel & GitHub Pages** (Despliegue continuo)
+* **Vercel** (Despliegue continuo)
 
 ---
 
